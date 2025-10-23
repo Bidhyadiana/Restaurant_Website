@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Payment - SK Restaurant</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff8f0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .payment-box {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+      width: 350px;
+      text-align: center;
+    }
+    h2 {
+      margin-bottom: 20px;
+      color: #ff6600;
+    }
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    button {
+      background: #ff6600;
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+    button:hover {
+      background: #cc5200;
+    }
+  </style>
+</head>
+<body>
+
+<div class="payment-box">
+  <h2>💳 Payment</h2>
+  <form onsubmit="return confirmPayment()">
+    <input type="text" placeholder="Card Holder Name" required>
+    <input type="text" placeholder="Card Number" maxlength="16" required>
+    <input type="text" placeholder="MM/YY" required>
+    <input type="password" placeholder="CVV" maxlength="3" required>
+    <button type="submit">Pay Now</button>
+  </form>
+  <div>
+  <h2>Or Pay Using QR Code</h2>
+  <div>
+    <img src="QR.jpg" style="width: 200px; height: 200px;">
+  </div>
+</div>
+</div>
+
+<script>
+function confirmPayment() {
+  alert("✅ Payment Successful! Your food is on the way 🚚🍴");
+  return false; // prevent actual form submission
+}
+</script>
+
+</body>
+</html>

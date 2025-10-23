@@ -1,0 +1,232 @@
+#briyani2{
+    width: 15%;
+    height: 15%;
+    border-radius: 60%;
+    object-fit: cover;
+    margin-left: 40px;
+    margin-top: 50px;
+}
+#briyani2:hover{
+    transform: scale(1.1);
+}
+
+nav{
+    background-color: rgb(35, 31, 31);
+    padding-left: 2px;
+    border-radius: 10px;
+    font-size: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap:40px;
+    justify-content: center;
+    text-align: center;
+    flex-direction: row;
+}
+.nav a:hover {
+  color: #ff6600;
+  transform: translateY(-2px);
+  translate: scale(1.1);
+}
+nav a{
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+#home{
+    color: white;
+    margin-left: 15%; 
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 18px;
+}
+#home:hover{
+    translate: scale(1.1);
+    color: #ff9900;   
+}
+#searchBtn{
+    translate: scale(1.1);
+    color: #ff9900; 
+}
+#Cart{
+    color: white;
+
+}
+
+#offer{
+    color: white;
+    padding-left: 10px;
+}
+#offer:hover{
+    translate: scale(1.1);
+    color: #ff9900;   
+}
+#noodle{
+    width: 14%;
+    height: 14%;
+    border-radius: 70%; 
+}
+#noodle:hover{
+    transform: scale(1.1);
+}
+#looli{
+    width: 15%;    /* <i class='bxr  bx-arrow-left-stroke-square'  ></i>*/ 
+    height: 15%;
+    border-radius: 60%;
+}
+#looli:hover{
+    transform: scale(1.1);
+}
+#fried{
+    width: 13.5%;
+    height: 13.5%;
+    border-radius: 60%;
+}
+#fried:hover{
+    transform: scale(1.1);
+}
+#chicken65{
+    width: 13.5%;
+    height: 13.5%;
+    border-radius: 60%;
+}
+#chicken65:hover{
+    transform: scale(1.1);
+}
+.names{
+    display: block;
+    padding-left: 5px;
+    gap: 45px;
+    margin-bottom: 0;
+
+}
+.row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+  }
+  .row1 {
+    display: flex;
+    gap: 76px;
+    justify-content: flex-start;
+    
+
+  }
+.food{
+    margin-left: 40px;
+    
+}
+.food .h img {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s ease forwards;
+    
+}
+.food .h img:hover{
+    transform: scale(1.1);
+    box-shadow: 16px 16px 16px hwb(20 8% 18%);
+}
+.food .h img:nth-child(1) { animation-delay: 0.2s; }
+.food .h img:nth-child(2) { animation-delay: 0.4s; }
+.food .h img:nth-child(3) { animation-delay: 0.6s; }
+.food .h img:nth-child(4) { animation-delay: 0.8s; }
+.food .h img:nth-child(5) { animation-delay: 1s; }
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.food .h img:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+
+.Fast img:hover {
+    transform: scale(1.1);
+    transition: transform 0.3s ease;
+}
+.shawarma{
+    width: 20%;
+    height: 20%;
+    margin-left: 75px;
+}
+.sand{
+    width: 20%;
+    height: 20%;
+    margin-left: 75px;
+}
+.burger{
+    width: 20%;
+    height: 20%;
+    margin-left: 65px;
+}
+.pizza{
+    width: 14%;
+    height: 14%;
+    margin-left: 75px;
+}
+#TC{
+    width: 25%;
+    height: 25%;
+}
+.second{
+    display: flex;
+    gap: 35px;
+}
+.box{
+    width: 200px;
+  padding: 15px;
+  background-color: #fff3e6;
+  border: 2px solid #ff9900;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  margin: 20px;
+}
+.first{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.third{
+    display: flex;
+    flex-wrap: wrap;
+    gap:10px;
+    background-color: black;
+
+}
+.third img:hover{
+    transform: scale(1.1);
+}
+.box1{
+    margin-left: 10px;
+}
+.Contact{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+#offers div:hover {
+    transform: scale(1.05);
+}
+button:hover {
+    background: #cc5200;
+}
+@media (max-width: 768px) {
+    .food .h img {
+        width: 90%; /* reduce image size */
+        margin: 10px auto;
+        display: block;
+    }
+
+    #offers {
+        padding: 20px 10px;
+    }
+
+    #offers div {
+        width: 100%; /* stack offers in column */
+    }
+}

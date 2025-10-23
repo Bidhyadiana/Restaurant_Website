@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        .Services {
+
+        border-radius: 5px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        width: 290px;
+        height: 150px;
+        text-align: center;
+
+        padding-bottom: 15px;
+        transition: transform 0.2s ease;
+        }
+        .Services:hover{
+            background-color: coral;
+            transform: scale(1.05);
+        }
+
+        section {
+        opacity: 0;
+        transform: translateY(30px);
+        animation: fadeInUp 1s ease forwards;
+        }
+        section:nth-of-type(2) { animation-delay: 0.3s; }
+        section:nth-of-type(3) { animation-delay: 0.6s; }
+        section:nth-of-type(4) { animation-delay: 0.9s; }
+
+        @keyframes fadeInUp {
+        to {
+        opacity: 1;
+        transform: translateY(0);
+        }
+        }
+
+        #videoPopup video {
+        border-radius: 10px;
+        animation: popVideo 1s ease;
+        }
+        @keyframes popVideo {
+        0% { transform: scale(0.8); opacity: 0; }
+        100% { transform: scale(1); opacity: 1; }
+        }
+
+        .Services:hover {
+        transform: scale(1.08) rotate(-1deg);
+        background-color: coral;
+
+        transition: 0.4s;
+        }
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            background-attachment: fixed;
+            background-size: cover;
+            color: #333;
+        }
+        .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        }
+        .logo img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        }
+        .logo h2 {
+        color: #ff6600;
+        font-size: 24px;
+        letter-spacing: 1px;
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+        <nav>
+            <div class="logo">
+                <img src="skimg.png" alt="SK Restaurant Logo">
+                <h2>SK Restaurant</h2>
+            </div>          
+            <a href="#" style="text-decoration: none; display: flex;" id="home"><i class='bx bxs-home' style="color:white;"></i>Home</a>
+            <a href="#script" id="searchBtn" style="text-decoration: none; color: white;  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; padding-top: 19px;" ><i class='bx bx-search'></i>Search</a>
+            <a href="https://www.google.com/maps/@11.7357965,79.075803,15z?entry=ttu&g_ep=EgoyMDI1MDgxOS4wIKXMDSoASAFQAw%3D%3D" style="text-decoration: none; color: white;  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; padding-top: 19px;" id="Loc">Location</a>
+            <a href="login.html" style="text-decoration: none;  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: white; padding-top: 16px;" id="Loc">🍽️ Menu</a>
+            <a href="offer.html" style="text-decoration: none; color: white;  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; padding-top: 16px;" id="offer">🎁Offers</a><br>
+            <a href="#CSec" style="text-decoration: none ; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; color: white; padding-top: 16px;" id="con">📞Contact</a>
+            <a href="card.html" style="text-decoration: none; color: white;  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; padding-top: 18px;" id="Cart"><i class='bx bx-cart'></i>Cart</a>
+        </nav>
+    </div>
+    <script id="script">
+        document.getElementById("searchBtn").addEventListener("click", function() {
+            document.getElementById("searchBox").style.display = "block";
+        });
+
+        function closeSearch() {
+            document.getElementById("searchBox").style.display = "none";
+        }
+    </script>
+    <section>
+        <div id="searchBox" style="display:none; position:fixed; top:20%; left:50%; transform:translate(-50%,-50%);
+        background:#fff; padding:20px; border-radius:10px; box-shadow:0 8px 16px rgba(0,0,0,0.3);">
+        <input type="text" placeholder="Search your favorite food..." style="padding:10px; width:250px;">
+        <button onclick="closeSearch()" style="background:red; color:#fff; padding:10px; border:none; margin-left:10px;">✖</button>
+    </div>
+    </section>
+    <section class="food"> 
+    <div class="h">
+        <h1>"Aroma you can't ignore"</h1>
+        <img src="briyani2.png" onclick="location.href='bri.html';" id="briyani2" style= "margin-left: 40px;">
+        <img src="noodle.jpg" onclick="location.href='noodle.html';" id="noodle" style="margin-left: 75px;">
+        <img src="looli.jpg" id="looli" style="margin-left: 82px;">
+        <img src="fried.png" id="fried" style="margin-left: 80px;">
+        <img src="chicken65.jpg" id="chicken65" style="margin-left: 80px;">
+    </div>
+    <div class="row">
+        <div class="names">
+            <h2>Chicken Briyani</h2>
+            <h3>⭐4.3 30-35 mins</h3>
+        </div>
+        <div class="names">
+            <h2>Chicken Noodles</h2>
+            <h3>⭐4.0 10-15 mins</h3>
+        </div>
+        <div class="names">
+            <h2>Chick Loolipop</h2>
+            <h3>⭐3.9 20-25 mins</h3>
+        </div>
+        <div class="names">
+            <h2>Chick Friedrice</h2>
+            <h3>⭐4.5 25-35 mins</h3>
+        </div>
+        <div class="names">
+            <h2>Chicken 65</h2>
+            <h3>⭐4.5 25-35 mins</h3>
+        </div>
+    </div> 
+    </section>
+    <section>
+        <hr>
+        <div id="videoPopup" style="display:flex;
+        width:100%; height:100%;">
+            <video id="myVideo" width="600" autoplay muted>
+                <source src="resvideo.mp4" type="video/mp4">
+            </video>
+            <h1 class="text1" style="color: black;margin-left: 90px; width: 750px; height: 280px; padding: 20px;  border-radius: 5px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); text-align: center; margin-right: 10px;">The essence of SK Restaurant, highlighting its signature dishes and vibrant dining experience. From sizzling biryanis 🍲 to flavorful noodles 🍜, the video captures the variety, freshness, and authenticity of the food. It creates a welcoming atmosphere with a mix of modern style and traditional taste, designed to attract food lovers.</h1>
+        </div>
+    </section>
+    <section>
+        <hr>
+        <h1 style="margin-left: 7%;">Fast Foods</h1> 
+        <div class="Fast">
+            <img src="burger.jpg" class="burger">
+            <img src="pizza.jpeg" class="pizza">
+            <img src="sand.jpeg" class="sand">
+            <img src="shawarma.jpeg" class="shawarma">
+        </div>
+        <div class="row">
+        <div class="names">
+            <h2> Burgers 🍔</h2>
+            <h3>⭐4.3 30-35 mins</h3>
+        </div>
+        <div class="names">
+            <h2>Pizzas 🍕</h2>
+            <h3>⭐4.0 10-15 mins</h3>
+        </div>
+        <div class="names">
+            <h2>Sandwiches 🥪</h2>
+            <h3>⭐3.9 20-25 mins</h3>
+        </div>
+        <div class="names">
+            <h2>Shawarma 🌯</h2>
+            <h3>⭐4.5 25-35 mins</h3>
+        </div>
+    </section>
+    <section style="padding-bottom: 30px; text-align: center;">
+        <hr>
+        <h1 style="-webkit-text-fill-color: coral; font-family:Georgia, 'Times New Roman', Times, serif; font-size: 40px;">Our Services</h1>
+        <p style="font-size: 28px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos laboriosam illo ipsum molestiae consequatur ad repellendus et nesciunt laborum eum?</p>
+        <div class="Servicesbox" style="display: flex; gap: 60px;justify-content: center; padding-top: 30px;">
+            <div class="Services">
+                <h2>Dine-in-Service</h2>
+                <p style="font-size: 20px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi, recusandae?</p>
+            </div>
+            <div class="Services">
+                <h2>Takeaway & Delivery</h2>
+                <p style="font-size: 20px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi, recusandae?</p>
+            </div>
+            <div class="Services">
+                <h2>Event & Catering</h2>
+                <p style="font-size: 20px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi, recusandae?</p>
+            </div>
+        </div>
+    </section>
+    <section id="CSec">
+        <hr>
+        <h1 style="font-size: 50px; margin-left: 65px; padding-top: 20px;">Contact</h1>
+        <div class="row1">
+            <div>
+            </div class="Contact">
+            <div class="bg">
+                <h1 style="font-size: 30px;">About</h1>
+                <ul style="font-size: 28px;">
+                    <li>Career</li>
+                    <li>Team</li>
+                    <li>Company</li>
+                    <li>Corporate</li>
+                </ul> 
+            </div>
+            <div class="bg">
+                <h3 style="font-size: 30px;">Available in</h3>
+                <ul style="list-style: none; padding: 0;font-size: 28px;">
+                <li><i class='bx bxs-map'></i> Bangalore</li>
+                <li><i class='bx bxs-map'></i> Gurgaon</li>
+                <li><i class='bx bxs-map'></i> Hyderabad</li>
+                <li><i class='bx bxs-map'></i> Delhi</li>
+                <li><i class='bx bxs-map'></i> Mumbai</li>
+                <li><i class='bx bxs-map'></i> Pune</li>
+                </ul>
+            </div>
+            <div class="bg">
+                <h3 style="font-size: 30px;">Legal</h3>
+                <ul style="list-style: none; padding: 0;font-size: 28px; text-emphasis-color:inherit;">
+                <li>Terms and Condition</li>
+                <li>Cookies Policy</li>
+                <li>Privacy Policy</li>
+                <li>Investor Relation</li>
+                <li>Authorization</li>
+                </ul>
+            </div>
+            <div class="bg">
+                <h3 style="font-size: 30px;">For Restaurants</h3>
+                <ul style="list-style: none; padding: 0;font-size: 28px;">
+                <li>Partner with Us</li>
+                <li>Apps for you</li>
+                </ul>
+            </div>
+            <div class="bg">
+                <h1 style="font-size: 30px;">Social Media</h1>
+                <a href="https://github.com/bidhyadiana/restaurant-web" target="_blank"><i class='bx bxl-github' style="font-size: 24px;"></i></a>
+                <a href="https://www.linkedin.com/in/YourUserName/" target="_blank"><i class='bx bxl-linkedin-square' style="font-size: 24px;"></i></a> 
+                <a href="https://twitter.com/YourUserName" target="_blank"><i class='bx bxl-twitter' style="font-size: 24px;"></i></a>
+                <a href="https://facebook.com/YourUserName" target="_blank"><i class='bx bxl-facebook-square' style="font-size: 24px;"></i></a>
+                <div>
+                    <a href="https://play.google.com/store/apps" target="_blank">
+                        <img src="googleplay.png" alt="Get it on Google Play" style="width:154px; height:45px; padding-top: 10px;">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <hr>
+        <div style="display: flex; flex-wrap: wrap; margin-left: 460px; gap: 30px;">
+            <h3>Privacy(Updated)</h3>
+            <h3>Customer health Data</h3>
+            <h3>Terms and Condition</h3>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; margin-left:400px; gap: 30px;">
+            <h3>Accessibility</h3>
+            <h3>Do Not Sell or Share My Personal Information</h3>
+            <h3>Cookie Settings</h3>
+        </div>
+    </section>
+
+</body>
+</html>

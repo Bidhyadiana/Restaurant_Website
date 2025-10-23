@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Noodles Variety</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #fff8f0;
+    }
+    header {
+      background-color: #ff6600;
+      padding: 20px;
+      text-align: center;
+      color: white;
+    }
+    h1 {
+      margin: 0;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      padding: 20px;
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      width: 250px;
+      text-align: center;
+      padding-bottom: 15px;
+      transition: transform 0.2s ease;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px 10px 0 0;
+    }
+    .card h3 {
+      margin: 10px 0;
+      color: #ff6600;
+    }
+    .card p {
+      color: #555;
+      font-size: 14px;
+      padding: 0 10px;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    button{
+        background-color: #ff6600;
+        color: white;
+        cursor: pointer;
+    }
+    
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🍜 Noodles Paradise 🍜</h1>
+  <p>Explore our variety of mouth-watering noodles</p>
+</header>
+
+<div class="container">
+    <script src="Noodlescard.js"></script>
+  <div class="card">
+    <img src="hakka.jpeg" alt="Veg Hakka Noodles">
+    <h3>Veg Hakka Noodles</h3>
+    <p>Classic Indo-Chinese noodles stir-fried with fresh veggies.</p>
+    <div>
+        <button onclick="increase()">Add</button>
+        <button onclick="reset()">Reset()</button>
+        <h4 id="count">0</h4>
+
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="schez.jpeg" alt="Chicken Schezwan Noodles">
+    <h3>Chicken Schezwan Noodles</h3>
+    <p>Spicy and tangy noodles with juicy chicken chunks.</p>
+    <div>
+        <button onclick="increase1()">Add</button>
+        <button onclick="reset1()">Reset()</button>
+        <h4 id="count1">0</h4>
+
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="egg.jpeg" alt="Egg Chow Mein">
+    <h3>Egg Chow Mein</h3>
+    <p>Soft noodles tossed with eggs, onions, and soy sauce.</p>
+    <div>
+        <button onclick="increase2()">Add</button>
+        <button onclick="reset2()">Reset()</button>
+        <h4 id="count2">0</h4>
+
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="seef.jpeg" alt="Seafood Noodles">
+    <h3>Seafood Noodles</h3>
+    <p>Loaded with prawns, squid, and fish in a savoury sauce.</p>
+    <div>
+        <button onclick="increase3()">Add</button>
+        <button onclick="reset3()">Reset()</button>
+        <h4 id="count3">0</h4>
+
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

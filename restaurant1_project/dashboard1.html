@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>System Blockchain Dashboard</title>
+    <style>
+        body { font-family: Arial; margin: 20px; }
+        table { border-collapse: collapse; margin-bottom: 30px; width: 100%; }
+        th, td { border: 1px solid #aaa; padding: 6px 10px; }
+        th { background: #334; color: #fff; }
+        tr.approved { background: #e2ffe2; }
+        tr.blocked { background: #ffd6d6; }
+    </style>
+</head>
+<body>
+    <h2>Approved Transactions</h2>
+    <table>
+        <tr><th>Index</th><th>IP</th><th>Step</th><th>Timestamp</th><th>Hash</th></tr>
+        {% for t in approved %}
+        <tr class="approved">
+            <td>{{ t.index }}</td>
+            <td>{{ t.ip }}</td>
+            <td>{{ t.step }}</td>
+            <td>{{ t.timestamp }}</td>
+            <td>{{ t.hash[:8] }}...</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+    <h2>Blocked/Alerted Transactions</h2>
+    <table>
+        <tr><th>Index</th><th>IP</th><th>Step</th><th>Timestamp</th><th>Hash</th></tr>
+        {% for t in blocked %}
+        <tr class="blocked">
+            <td>{{ t.index }}</td>
+            <td>{{ t.ip }}</td>
+            <td>{{ t.step }}</td>
+            <td>{{ t.timestamp }}</td>
+            <td>{{ t.hash[:8] }}...</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

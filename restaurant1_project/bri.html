@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        body{
+            background-color: black;
+        }
+        h1{
+            background-color: darkgoldenrod;
+            color: white;
+            height: 50px;
+            border-radius: 10px;
+            text-align:left;
+        }
+        a{
+            text-decoration: none;
+            margin-left: 45%;
+        }
+        p{
+            font-size: 180%;
+            color: white;
+            text-align: center;
+        }
+        .third button{
+            background-color: coral;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>“Every State’s Secret Recipe, Now On Your Screen” <a href="index.html" style="color: white;">Home</a></h1>
+    <p>"We don’t fake the plate.","What you see is what you eat."</p>
+    <section id="first" style="background-color: #000000; background-size: cover;">
+        <div style="display: flex; justify-content: center; align-items: center; background-color: #000000;">
+            <div class="second">
+                <img src="table.jpeg" style="width: 850px; height: 1010px;">
+            </div>
+            <div class="third" style="background-color: #000000;  animation: fadeInUp 1s ease forwards;">
+                <div class="third">
+                    <img src="c1.png"  style="margin-left: 100px;" class="box">
+                    <div style="text-align: center; background-color: #000000;">
+                        <h3 style="color: white;">Chettinadu Chicken</h3>
+                            <!-- <button onclick="increase()">Add</button>
+                            <button onclick="reset()">Reset()</button> -->
+                            <button onclick="addToCart(0)">Add</button>
+                    <button onclick="resetCart()">Delete</button>
+                            <!-- <h4 id="count" style="color: white;">0</h4> -->
+                    </div>
+                </div>
+                
+                <div class="third">
+                    <img src="c2 chetti.webp" class="box">
+                    <div style="text-align: center; background-color: #000000;">
+                        <h3 style="color: white;">Chicken Briyani</h3>
+                            <!-- <button onclick="increase()">Add</button>
+                            <button onclick="reset()">Reset()</button> -->
+                            <button onclick="addToCart(1)">Add</button>
+                    <button onclick="resetCart()">Delete</button>
+                            <!-- <h4 id="count" style="color: white;">0</h4> -->
+                    </div>
+                </div>
+
+                <div class="third">
+                    <img src="c3 hydra.webp" width="300px" style="margin-left: 100px;" class="box" >
+                    <div style="text-align: center; background-color: #000000;">
+                        <h3 style="color: white;">Ambur Briyani</h3>
+                        <!-- <button onclick="increase()">Add</button>
+                        <button onclick="reset()">Reset()</button> -->
+                        <button onclick="addToCart(2)">Add</button>
+                    <button onclick="resetCart()">Delete"</button>
+<!--                         <h4 id="count" style="color: white;">0</h4> -->
+                    </div>
+                </div>
+
+                <div class="third">
+                    <img src="c4 ambur.webp" width="300px" class="box">
+                    <div style="text-align: center; background-color: #000000;">
+                        <h3 style="color: white;">Hyderabad Briyani</h3>
+                        <!-- <button onclick="increase()">Quantity</button>
+                        <button onclick="reset()">Reset()</button> -->
+                        <button onclick="addToCart(3)">Add</button>
+                    <button onclick="resetCart()">Delete</button>
+                        <!-- <h4 id="count" style="color: white;">0</h4> -->
+                    </div>
+                </div>
+
+                <div class="third">
+                    <img src="c5 kas.jpeg" width="300px" style="margin-left: 100px;" class="box">
+                    <div style="text-align: center; background-color: #000000;">
+                        <h3 style="color: white;">Kashmir Briyani</h3>
+                        <!-- <button onclick="increase()">Add</button>
+                        <button onclick="reset()">Reset()</button> -->
+                        <button onclick="addToCart(4)">Add</button>
+                        <button onclick="resetCart()">Delete</button>
+                        <!-- <h4 id="count" style="color: white;">0</h4> -->
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+
+
+    
+    <script>
+        /*let count=0;
+        function increase(){
+            count++;
+            document.getElementById("count").textContent=count;
+            
+        }
+        function reset(){
+            count=0;
+            document.getElementById("count").textContent=count;
+        }*/
+
+  // Define your food items and prices
+  const items = [
+    { name: "ChettiNadu Chicken", price: 99 },
+    { name: "Chicken Biryani", price: 199 },
+    { name: "Ambur Biryani", price: 179 },
+    { name: "Hyderabadi Biryani", price: 189 },
+    { name: "Kashmiri Biryani", price: 209 }
+  ];
+
+
+  // Add to cart
+  function addToCart(index) {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    cart.push(items[index]);
+    localStorage.setItem("cart", JSON.stringify(cart));
+    alert(items[index].name + " added to cart ✅");
+  }
+
+  // Reset cart (optional)
+  function resetCart() {
+    localStorage.removeItem("cart");
+    alert("Cart cleared 🗑️");
+  }
+</script>
+
+</body>
+</html> 

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Login Page</title>
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        height: 100vh;
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .login-container {
+        background-color: rgb(36, 34, 34);
+        backdrop-filter: blur(10px);
+        padding: 35px;
+        border-radius: 15px;
+        box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+        width: 300px;
+        text-align: center;
+        color: white;
+        animation: fadeIn 1.5s ease forwards;
+        opacity: 0;
+    }
+
+    h1 {
+        margin-bottom: 20px;
+        font-size: 24px;
+    }
+
+    input {
+        width: 90%;
+        padding: 10px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    input:focus {
+        transform: scale(1.05);
+        box-shadow: 0 0 10px rgb(255, 255, 255);
+        outline: none;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        margin-top: 15px;
+        font-size: 18px;
+        font-weight: bold;
+        color: rgb(9, 9, 9);
+        background-color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    button:hover {
+        transform: scale(1.1);
+        background: linear-gradient(45deg, #e36206, lab(50.44% 52.55 58.11));
+    }
+
+    #login{
+        color: rgb(50, 49, 49);
+        text-decoration: none;
+        font-size: 14px;
+        color: white;
+    }
+    #forget{
+        color: rgb(50, 49, 49);
+        text-decoration: none;
+        font-size: 14px;
+        color: white;
+        text-align: start;
+    }
+    #studentID{
+        background-color: rgb(50, 49, 49);
+        color: white;
+    }
+    #password{
+        background-color: rgb(50, 49, 49);
+        color: white;
+    }
+
+    @keyframes fadeIn {
+        0% {
+            opacity: 0;
+            transform: translateY(-30px);
+        }
+        100% {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="login-container">
+    <h1>Welcome to SK Mess</h1>
+    <form onsubmit="return validateForm()">
+        <input type="email" id="studentID" placeholder="Enter your Email" required>
+        <input type="password" id="password" placeholder="Enter your Password" required>
+        <div>
+            <a href="#" id="forget" style="text-align:left;">Forgot Password?</a>
+        </div>
+        <button type="submit"><a href="res.html" id="login" style="color: rgb(50, 49, 49);;"> Login In </a></button>
+    </form>
+</div>
+
+<script>
+function validateForm() {
+    var email = document.getElementById("studentID").value;
+    var password = document.getElementById("password").value;
+
+    if (email === "" || password === "") {
+        alert("Please fill all fields");
+        return false;
+    }
+    return true;
+}
+</script>
+
+</body>
+</html>
